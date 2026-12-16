@@ -1,0 +1,8 @@
+INFO: Application started
+WARNING: Memory usage is high
+ERROR: Database connection failed
+INFO: User logged in
+ERROR: File not found
+WARNING: Disk space is low
+INFO: Application running successfully
+ERROR: Network connection failed
